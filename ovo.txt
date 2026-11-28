@@ -1,0 +1,9 @@
+Questão 1 - Fritar um ovo
+
+Pegar um ovo na geladeira
+Pegar frigideira
+Ligar o fogão
+Pegar uma porção de manteiga e colocar na frigideira
+Quebrar o ovo e colocar na frigideira
+Colocar uma pitada de sal no ovo
+Se o ovo estiver no ponto desejado, desligar fogão, senão, deixar fritar mais um pouco
